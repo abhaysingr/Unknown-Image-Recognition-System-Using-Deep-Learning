@@ -24,6 +24,11 @@ A user-friendly web interface (frontend) is provided, powered by a Flask backend
     *   `matplotlib`
     *   `Flask`
 
+## Dataset
+```bash
+https://www.kaggle.com/datasets/jessicali9530/caltech256
+```
+
 ## Dependencies
 
 To run this project, you need to have Python 3 installed. You can install the required Python packages using pip:
