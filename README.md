@@ -1,4 +1,4 @@
-# Caltech-256 Image Classification using EfficientNetB3
+# Unknown Image Recognition System Using Deep Learning
 
 This project implements an image classification model to classify images from the Caltech-256 dataset. The model is built using the EfficientNetB3 architecture in PyTorch. The project also includes a Flask-based web application to serve the trained model for inference.
 
